@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className+=" js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lens and Legacy – Photography &amp; Videography</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;800&family=Noto+Sans+Sinhala:wght@400;600;800&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap">
+<script>document.documentElement.className+=" js"</script>
+<style>
+:root{--bg:#f4eee2;--surf:#fffdf8;--text:#10201c;--muted:#5d6a64;--acc:#0f4a3c;--acc2:#d9b56b;--ink:#fff;--line:#ddd3be;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07110f;--surf:#0e1c18;--text:#f3ecdd;--muted:#9fb0a8;--acc:#d9b56b;--ink:#10201c;--line:#24352f}}
+:root[data-theme="dark"]{--bg:#07110f;--surf:#0e1c18;--text:#f3ecdd;--muted:#9fb0a8;--acc:#d9b56b;--ink:#10201c;--line:#24352f}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Noto Sans Tamil","Noto Sans Sinhala",system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+.serif{font-family:"Cormorant Garamond","Noto Sans Tamil","Noto Sans Sinhala",serif}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--acc2);z-index:60}
+nav{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:50;display:flex;gap:2px;padding:6px;border-radius:999px;background:rgba(6,18,14,.65);backdrop-filter:blur(14px);max-width:94vw;overflow-x:auto;scrollbar-width:none}
+nav a{color:#fff;text-decoration:none;font-size:.82rem;font-weight:600;padding:8px 13px;border-radius:999px;white-space:nowrap;transition:.3s}
+nav a.on{background:var(--acc2);color:#1c1715}
+.btn{display:inline-block;margin:14px 10px 0 0;padding:13px 28px;border-radius:999px;background:var(--acc);color:var(--ink);text-decoration:none;border:2px solid var(--acc);cursor:pointer;font:inherit;font-weight:700;transition:transform .2s}
+.btn:hover{transform:scale(1.05)}
+.btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+/* hero */
+.hero{position:relative;height:100vh;min-height:560px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:0 6vw 90px;color:#fff;background:#040a08}
+.bg{position:absolute;inset:-6%;background:radial-gradient(circle at 72% 28%,rgba(217,181,107,.5),transparent 42%),radial-gradient(circle at 15% 75%,rgba(31,107,85,.5),transparent 50%),linear-gradient(160deg,#0d2a22,#040a08);animation:kb 14s ease-out both,iris 1.6s .2s cubic-bezier(.7,0,.2,1) both}
+@keyframes iris{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(150% at 50% 50%)}}
+@keyframes kb{from{transform:scale(1.3) rotate(3deg);filter:blur(8px)}to{transform:none;filter:none}}
+.hero>*:not(.bg):not(.iris){position:relative;z-index:2}
+.hero small{letter-spacing:.2em;color:var(--acc2);font-weight:600}
+.hero h1{font-size:clamp(2.2rem,6.5vw,4.8rem);line-height:1.08;margin:.2em 0}
+.ln{display:block;overflow:hidden;padding-bottom:.1em}
+.ln span{display:block;animation:up 1.1s 1s cubic-bezier(.2,.8,.2,1) both}
+.ln:nth-child(2) span{animation-delay:1.25s;font-style:italic;background:linear-gradient(100deg,#b08d4a,#f6e0a0 45%,#b08d4a);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes up{from{transform:translateY(115%)}}
+.fi{animation:fi 1s 1.7s both}
+@keyframes fi{from{opacity:0}}
+.hero p{max-width:48ch;opacity:.85;margin:0}
+.logo{position:absolute!important;top:calc(108px + env(safe-area-inset-top,0px));left:6vw}
+.tick{position:absolute!important;left:0;right:0;bottom:0;overflow:hidden;white-space:nowrap;background:var(--acc);color:var(--ink);font-size:.78rem;letter-spacing:.14em;padding:10px 0;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+.tick span{display:inline-block;padding-left:100%;animation:t 30s linear infinite}
+@keyframes t{to{transform:translateX(-100%)}}
+section{padding:12vh 6vw}
+h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;margin:0 0 .3em}
+h2 em{color:var(--acc);font-style:italic}
+.sub{color:var(--muted);max-width:55ch;margin:0 0 32px}
+.js .js .rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.js .js .rv.in{opacity:1;transform:none}
+/* moods */
+.arches{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.am{width:110px;height:170px;border-radius:999px 999px 16px 16px;border:2px solid transparent;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:14px;font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;transition:opacity .7s calc(var(--i)*.1s),transform .7s calc(var(--i)*.1s),border-color .3s}
+.js .am{opacity:0;transform:translateY(60px) scale(.8)}
+.js .js .am{opacity:0;transform:translateY(60px) scale(.8)}
+.js .in .am{opacity:1;transform:none}
+.am.on{border-color:var(--acc2);transform:translateY(-10px)!important}
+.am b{font-size:1.8rem;margin-bottom:6px}
+.stage{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+.big{min-height:380px;border-radius:28px;color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:flex-end;transition:background .5s}
+.big.pop>*{animation:pop .6s both}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.96)}}
+.big .em{font-size:3.4rem}
+.big h3{font-size:2rem;margin:0}
+.big p{margin:.3em 0;max-width:40ch;opacity:.9}
+.ml{display:grid;gap:8px;align-content:start}
+.ml button{text-align:left;padding:14px 18px;border-radius:16px;border:1px solid var(--line);background:var(--surf);color:var(--text);font:inherit;font-weight:600;cursor:pointer;transition:.3s}
+.ml button.on{border-color:var(--acc);transform:translateX(8px);color:var(--acc)}
+/* 3D packs, rail, arch, reels share track */
+.tk{position:relative;display:flex;overflow-x:auto;scrollbar-width:none;margin:0 -6vw;scroll-snap-type:x mandatory}
+.tk::-webkit-scrollbar{display:none}
+.tk>*{scroll-snap-align:center;flex:none}
+.cyl{gap:0;padding:40px calc(50% - 120px)}
+.pk{width:240px;height:350px;border-radius:26px;color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;will-change:transform}
+.pk b{font-size:1.6rem}.pk span{opacity:.9;font-size:.9rem}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.pl{padding:8px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--surf);color:var(--text);cursor:pointer;font:inherit;font-weight:600;font-size:.9rem}
+.pl.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.rail{padding:60px calc(50% - 100px) 40px;gap:20px}
+.rail::before{content:"";position:absolute;left:0;right:0;top:44px;height:3px;background:var(--line);width:max(100%,var(--w,100%))}
+.it{width:200px;transition:filter .4s,opacity .4s,transform .4s;filter:blur(3px);opacity:.5}
+.it.fx{filter:none;opacity:1;transform:translateY(8px) scale(1.08)}
+.sw{transform-origin:top center;animation:sw 4s ease-in-out infinite alternate;animation-delay:var(--d)}
+@keyframes sw{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+.sw::before{content:"";display:block;width:2px;height:22px;background:var(--acc2);margin:-22px auto 0}
+.sw div{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:22px 16px;text-align:center}
+.sw .e{font-size:2.4rem;border:0;padding:0;background:none}
+.sw h4{margin:.2em 0;font-size:1rem}.sw p{margin:0;font-size:.82rem;color:var(--muted)}
+/* feel */
+#feel{height:220vh;padding:0;position:relative}
+.pin{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center;background:var(--bg)}
+#ft{position:absolute;top:14vh;text-align:center;width:100%;z-index:3}
+#ft h2{margin:0}
+.cv{width:min(62vw,620px);aspect-ratio:16/10;border-radius:26px;background:linear-gradient(135deg,#1f6b55,#06231b 55%,#d9b56b);display:grid;place-items:center;color:#fff;cursor:pointer;z-index:2;will-change:transform}
+.cv i{width:76px;height:76px;border-radius:50%;background:var(--acc2);color:#1c1715;display:grid;place-items:center;font-style:normal;font-size:1.6rem;animation:pu 2s infinite}
+@keyframes pu{50%{box-shadow:0 0 0 20px rgba(212,162,76,.2)}}
+.cv div{position:absolute;bottom:14px;font-size:.85rem;opacity:.85}
+.col{position:absolute;top:-20%;width:min(15vw,150px);display:grid;gap:14px;will-change:transform}
+#cl{left:3vw}#cr{right:3vw}
+.col div{height:150px;border-radius:16px}
+/* arch */
+.arch{padding:30px calc(50% - 80px) 40px;gap:10px;align-items:center}
+.ar{width:160px;height:310px;border-radius:999px 999px 18px 18px;transition:opacity .2s}
+.cap{text-align:center;font-weight:600;font-size:1.3rem}
+/* stories */
+.rt{padding:20px 6vw 30px;gap:16px;margin:0 -6vw}
+.rc{width:170px;height:300px;border-radius:20px;color:#fff;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;cursor:pointer;border:0;font:inherit;text-align:left;transition:transform .3s}
+.rc:hover{transform:translateY(-8px) scale(1.04)}
+.rc b{font-size:1rem}.rc span{font-size:.78rem;opacity:.85}
+#ov{position:fixed;inset:0;z-index:100;background:rgba(8,6,4,.95);display:none;align-items:center;justify-content:center;gap:3vw;padding:20px}
+#ov.on{display:flex}
+.sd{width:min(14vw,110px);height:200px;border-radius:14px;opacity:.5;transform:scale(.85);cursor:pointer;border:0}
+.mn{position:relative;width:min(70vw,300px);height:min(78vh,520px);border-radius:22px;color:#fff;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;animation:pop .5s both}
+.mn b{font-size:1.4rem}
+.pg{position:absolute;top:10px;left:10px;right:10px;height:3px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden}
+.pg i{display:block;height:100%;width:0;background:#fff;animation:pg 5s linear forwards}
+@keyframes pg{to{width:100%}}
+#x{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:20px;background:none;border:0;color:#fff;font-size:2rem;cursor:pointer}
+/* weave */
+#wv{width:100%;height:320px;display:block}
+.sws{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.sb{display:flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--surf);color:var(--text);font:inherit;font-weight:600;cursor:pointer}
+.sb i{width:18px;height:18px;border-radius:50%}
+.sb.on{border-color:var(--acc);box-shadow:0 0 0 3px rgba(212,162,76,.3)}
+.cc{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}.cc a,.cc span{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surf);color:var(--text);text-decoration:none;font-weight:600;font-size:.9rem}.cc a:hover{border-color:var(--acc)}
+.ph{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.pk,.rc,.big,.am,.ar,.sd,.col div{position:relative;overflow:hidden}
+.pk>*:not(.ph),.rc>*:not(.ph),.big>*:not(.ph),.am>*:not(.ph){position:relative;z-index:1}
+.mn b,.mn span{position:relative}
+.hh{inset:auto;right:5vw;bottom:70px;width:min(46vw,380px);height:min(72vh,560px);opacity:.85}
+@media(max-width:700px){.hh{opacity:.3}}
+#lg{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:55;display:flex;gap:2px;padding:5px;border-radius:999px;background:rgba(6,18,14,.78);backdrop-filter:blur(12px)}
+#lg button{border:0;background:none;color:#fff;font:inherit;font-weight:600;font-size:.8rem;padding:7px 12px;border-radius:999px;cursor:pointer}
+#lg button.on{background:var(--acc2);color:#10201c}
+.wm{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.wr{display:flex;align-items:center;gap:10px}
+.wt{font-family:"Great Vibes","Cormorant Garamond",cursive;font-size:clamp(2.3rem,5.5vw,3.4rem);line-height:1.1;white-space:nowrap;background:linear-gradient(100deg,#b08d4a,#f6e0a0 45%,#b08d4a);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .1em}
+.wt .an{font-family:"Cormorant Garamond",serif;font-size:.4em;letter-spacing:.12em;margin:0 .2em}
+.ws{display:flex;align-items:center;gap:10px;font-size:.62rem;letter-spacing:.3em;color:#d9b56b;padding-left:54px}
+.ws i{display:block;width:30px;height:1px;background:#d9b56b}
+.hw .wt{display:inline-block;padding:.05em .12em .2em;margin-bottom:-.12em;font-size:clamp(3.6rem,12.5vw,6.2rem);line-height:.95;filter:drop-shadow(0 4px 26px rgba(217,181,107,.4))}
+.hw .l2{display:block;width:fit-content;margin-left:clamp(36px,9vw,110px)}
+.hw .ws{padding-left:0;margin-top:10px}
+@media(max-height:720px){.hw .wt{font-size:clamp(3rem,9vw,4.6rem)}}
+.hero>.brand{position:absolute!important;inset:0;z-index:1!important;pointer-events:none;overflow:hidden;animation:fi 1.4s 1.2s both}
+.rays{position:absolute;left:-30%;top:-40%;width:90vmax;height:90vmax;background:conic-gradient(transparent 0 10deg,rgba(246,224,160,.09) 14deg,transparent 22deg 70deg,rgba(246,224,160,.07) 76deg,transparent 84deg 150deg,rgba(246,224,160,.06) 156deg,transparent 166deg);animation:rot 140s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.g3{position:absolute;inset:74px 3vw 100px;background-image:linear-gradient(rgba(217,181,107,.14),rgba(217,181,107,.14)),linear-gradient(rgba(217,181,107,.14),rgba(217,181,107,.14)),linear-gradient(rgba(217,181,107,.14),rgba(217,181,107,.14)),linear-gradient(rgba(217,181,107,.14),rgba(217,181,107,.14));background-size:1px 100%,1px 100%,100% 1px,100% 1px;background-position:33.33% 0,66.66% 0,0 33.33%,0 66.66%;background-repeat:no-repeat}
+.ap{position:absolute;right:-8vw;top:60px;width:min(78vw,540px);opacity:.3;animation:rot 90s linear infinite}
+.sw{position:absolute;left:3vw;top:150px;width:min(92vw,680px);height:auto}
+.sw path{stroke-dasharray:900;animation:dr 2.6s 1.6s ease both}
+@keyframes dr{from{stroke-dashoffset:900}}
+.bk i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,var(--c),transparent 70%);animation:fl var(--d) ease-in-out infinite alternate}
+@keyframes fl{from{transform:translateY(0);opacity:.35}to{transform:translateY(-26px);opacity:.85}}
+.cb{position:absolute;width:34px;height:34px;border:2px solid #d9b56b;opacity:.75}
+.cb.a{top:74px;left:3vw;border-right:0;border-bottom:0}.cb.b{top:74px;right:3vw;border-left:0;border-bottom:0}
+.cb.c{bottom:100px;left:3vw;border-right:0;border-top:0}.cb.d{bottom:100px;right:3vw;border-left:0;border-top:0}
+.hud{position:absolute;top:88px;right:calc(3vw + 18px);text-align:right;font:600 .72rem/1.6 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;color:#f6e0a0}
+.rec{color:#ff5b5b;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+@media(max-width:700px){.hud{font-size:.62rem}.ap{opacity:.22}}
+/* form + footer */
+form{max-width:620px;display:grid;gap:14px}
+label{font-weight:600;font-size:.92rem}
+input,select,textarea{width:100%;padding:13px 15px;margin-top:6px;border-radius:14px;border:1px solid var(--line);background:var(--surf);color:var(--text);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc)}
+#ok{display:none;padding:16px;border-radius:14px;border:1px solid var(--acc);background:var(--surf)}
+footer{background:linear-gradient(160deg,#0d2a22,#040a08);color:#fff;padding:10vh 6vw 40px}
+.fl{margin-bottom:22px}
+footer h2{max-width:14ch}footer h2 em{color:var(--acc2)}
+footer small{opacity:.7}
+@media(max-width:700px){.stage{grid-template-columns:1fr}.am{width:92px;height:150px}.col{width:18vw}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.am,.ln span,.fi{opacity:1!important;transform:none!important}.iris{display:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav id="nav"><a href="#home">Home</a><a href="#moods">Looks</a><a href="#packs">Shoots</a><a href="#services">Services</a><a href="#feel">Showreel</a><a href="#stories">Stories</a><a href="#contact">Contact</a></nav>
+
+<div id="lg"><button data-l="ta">தமிழ்</button><button data-l="en">English</button><button data-l="si">සිංහල</button></div>
+<noscript><div style="position:fixed;left:0;right:0;bottom:0;z-index:99;background:#d9b56b;color:#10201c;padding:12px;text-align:center;font:600 14px sans-serif">இந்த இணையதளம் முழுமையாகத் தெரிய Chrome / Safari browser-ல் திறக்கவும். · Please open this file in Chrome or Safari.</div></noscript>
+<div class="hero" id="home">
+<div class="bg"></div>
+<div class="brand" aria-hidden="true"><div class="rays"></div><div class="g3"></div><svg class="ap" viewBox="0 0 200 200" fill="none" stroke="#d9b56b" stroke-width="1"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="84" stroke-width="6" stroke-dasharray="1 6"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="28"/><path d="M100 4V72" transform="rotate(0 100 100)"/><path d="M100 4V72" transform="rotate(60 100 100)"/><path d="M100 4V72" transform="rotate(120 100 100)"/><path d="M100 4V72" transform="rotate(180 100 100)"/><path d="M100 4V72" transform="rotate(240 100 100)"/><path d="M100 4V72" transform="rotate(300 100 100)"/></svg><svg class="sw" viewBox="0 0 640 160"><defs><linearGradient id="gg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#b08d4a" stop-opacity="0"/><stop offset=".5" stop-color="#f6e0a0"/><stop offset="1" stop-color="#b08d4a" stop-opacity="0"/></linearGradient></defs><path d="M10 140C170 -10 450 -30 630 110" fill="none" stroke="url(#gg)" stroke-width="2.5"/><path d="M40 150C200 20 460 0 620 130" fill="none" stroke="url(#gg)" stroke-width="1" opacity=".6"/></svg><div class="bk"><i style="--x:58%;--y:16%;--s:90px;--d:9s;--c:rgba(246,224,160,.5)"></i><i style="--x:82%;--y:30%;--s:46px;--d:7s;--c:rgba(60,190,150,.45)"></i><i style="--x:70%;--y:52%;--s:120px;--d:12s;--c:rgba(246,224,160,.3)"></i><i style="--x:12%;--y:42%;--s:60px;--d:10s;--c:rgba(60,190,150,.4)"></i><i style="--x:40%;--y:10%;--s:34px;--d:6s;--c:rgba(246,224,160,.5)"></i><i style="--x:90%;--y:12%;--s:64px;--d:11s;--c:rgba(246,224,160,.35)"></i><i style="--x:30%;--y:48%;--s:26px;--d:8s;--c:rgba(246,224,160,.5)"></i><i style="--x:50%;--y:34%;--s:70px;--d:13s;--c:rgba(60,190,150,.3)"></i></div><b class="cb a"></b><b class="cb b"></b><b class="cb c"></b><b class="cb d"></b><div class="hud"><div><b class="rec">●</b> REC <span id="tcd">00:00:00</span></div><div>f/1.8 · 1/250 · ISO 100</div></div></div>
+<div class="wm logo fi hw"><span class="wt">Lens <span class="an">and</span></span><span class="wt l2">Legacy</span><div class="ws"><i></i><span>PHOTOGRAPHY • VIDEOGRAPHY</span><i></i></div></div>
+<h1 class="serif"><span class="ln"><span>Capture Today…</span></span><span class="ln"><span>Preserve Forever.</span></span></h1>
+<p class="fi">உங்கள் வாழ்வின் ஒவ்வொரு அழகான தருணத்தையும் சினிமாட்டிக் தரத்தில் படம்பிடிக்கிறோம்.</p>
+<div class="fi"><a class="btn" href="#contact">Book a Shoot</a><a class="btn alt" href="#moods">Explore the Looks</a></div>
+<div class="tick"><span>WEDDINGS ✦ PHOTOGRAPHY ✦ VIDEOGRAPHY ✦ PRE-SHOOTS ✦ BIRTHDAY SHOOTS ✦ WEDDINGS ✦ PHOTOGRAPHY ✦ VIDEOGRAPHY ✦ PRE-SHOOTS ✦ BIRTHDAY SHOOTS ✦ WEDDINGS ✦ PHOTOGRAPHY ✦ VIDEOGRAPHY ✦ PRE-SHOOTS ✦ BIRTHDAY SHOOTS ✦ </span></div>
+</div>
+
+<section id="moods">
+<h2 class="serif rv">Choose your <em>Mood.</em></h2>
+<p class="sub rv">ஒரு மூடைத் தேர்ந்தெடுங்கள் – அதற்கேற்ற ஷூட்டைப் பாருங்கள்.</p>
+<div class="arches rv" id="arches"></div>
+<div class="stage rv"><div class="big" id="big"></div><div class="ml" id="ml"></div></div>
+</section>
+
+<section id="packs">
+<h2 class="serif rv">Pick a <em>Shoot.</em></h2>
+<p class="sub rv">Swipe / scroll செய்யுங்கள் – கார்டுகள் 3D-யில் சுழலும்.</p>
+<div class="tk cyl" id="cyl"></div>
+</section>
+
+<section id="services">
+<h2 class="serif rv">Every service, <em>on the rail.</em></h2>
+<div class="pills rv" id="pills"></div>
+<div class="tk rail" id="rail"></div>
+</section>
+
+<section id="feel">
+<div class="pin">
+<div id="ft"><h2 class="serif">Feel the <em>moment.</em></h2></div>
+<div class="col" id="cl"></div><div class="col" id="cr"></div>
+<div class="cv" id="cv"><i>▶</i><div id="rc">Showreel</div></div>
+</div>
+</section>
+
+<section id="bridal">
+<h2 class="serif rv">Our <em>Gallery.</em></h2>
+<div class="tk arch" id="arch"></div>
+<div class="cap serif" id="ac"></div>
+<div style="text-align:center"><a class="btn" href="#contact">Enquire</a></div>
+</section>
+
+<section id="stories">
+<h2 class="serif rv">Stories, <em>in motion.</em></h2>
+<p class="sub rv">ஒரு ஸ்டோரியைத் தொடுங்கள்.</p>
+<div class="tk rt" id="rt"></div>
+</section>
+
+<section id="weave">
+<h2 class="serif rv">Photo, film, <em>one story.</em></h2>
+<div class="sws rv" id="sws"></div>
+<canvas id="wv"></canvas>
+<p class="sub" id="wd"></p>
+</section>
+
+<section id="contact">
+<h2 class="serif rv">Let's <em>talk.</em></h2>
+<p class="sub rv">விவரங்களை அனுப்புங்கள், விரைவில் அழைக்கிறோம்.</p>
+<div class="cc rv"><a href="tel:+94758802042">📞 075 880 2042</a><a href="https://wa.me/94758802042" target="_blank" rel="noopener">💬 WhatsApp</a><a href="mailto:vasanthsemi@gmail.com">✉️ vasanthsemi@gmail.com</a><span>📍 Rathnapura, Kahawatta</span><a href="https://www.facebook.com/share/1CQsmVJE9Z/?mibextid=wwXIfr" target="_blank" rel="noopener">📘 Facebook</a><a href="https://www.instagram.com/semivasanth" target="_blank" rel="noopener">📷 Instagram</a></div>
+<form id="f" class="rv">
+<label>பெயர்<input required></label>
+<label>தொலைபேசி<input type="tel" required></label>
+<label>மின்னஞ்சல்<input type="email"></label>
+<label>சேவை<select id="sv"></select></label>
+<label>நிகழ்வு தேதி<input type="date"></label>
+<label>செய்தி<textarea rows="4"></textarea></label>
+<button class="btn" type="submit">WhatsApp-ல் அனுப்பு</button>
+<div id="ok" role="status">நன்றி! WhatsApp திறக்கவில்லை என்றால் <a id="wa" target="_blank" rel="noopener" href="https://wa.me/94758802042">இங்கே கிளிக் செய்யுங்கள்</a>.</div>
+</form>
+</section>
+
+<footer>
+<div class="wm fl"><div class="wr"><svg class="wi" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#d9b56b" stroke-width="1.6" aria-hidden="true"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="7"/><path d="M24 4v13M24 31v13M6.7 14l11.3 6.5M30 27.5L41.3 34M6.7 34l11.3-6.5M30 20.5L41.3 14"/></svg><span class="wt">Lens <span class="an">and</span> Legacy</span></div><div class="ws"><i></i><span>PHOTOGRAPHY • VIDEOGRAPHY</span><i></i></div></div>
+<h2 class="serif">Capture Today. <em>Preserve Forever.</em></h2>
+<p style="opacity:.8">📞 075 880 2042 · ✉️ vasanthsemi@gmail.com · 📍 Rathnapura, Kahawatta · <a style="color:inherit" href="https://www.facebook.com/share/1CQsmVJE9Z/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a> · <a style="color:inherit" href="https://www.instagram.com/semivasanth" target="_blank" rel="noopener">Instagram</a></p>
+<small>© Lens and Legacy · All rights reserved</small>
+</footer>
+
+<div id="ov"><button id="x" aria-label="Close">×</button><div id="ovm" style="display:contents"></div></div>
+
+<script>
+var $=function(i){return document.getElementById(i)},cl=function(v,a,b){return Math.max(a,Math.min(b,v))};
+function G(c){return "linear-gradient(160deg,"+c+")"}
+var D="rgba(0,0,0,.55)",B='<circle cx="100" cy="120" r="75" fill="rgba(255,236,185,.2)"/><circle cx="100" cy="120" r="40" fill="rgba(255,236,185,.18)"/><rect y="262" width="200" height="40" fill="rgba(0,0,0,.4)"/>';
+var CP='<path d="M54 172Q70 162 86 172L90 215L82 215L82 262L58 262L58 215L50 215Z" fill="'+D+'"/><circle cx="70" cy="150" r="10" fill="'+D+'"/><path d="M115 170Q125 162 135 170L132 190L118 190Z" fill="'+D+'"/><path d="M118 188L132 188L154 262L96 262Z" fill="'+D+'"/><circle cx="125" cy="154" r="9.5" fill="'+D+'"/><path d="M116 150Q125 136 134 150L140 215L110 215Z" fill="rgba(0,0,0,.25)"/>';
+var FG={wed:B+CP,
+pre:B+'<rect x="20" y="160" width="6" height="102" fill="'+D+'"/><circle cx="23" cy="148" r="26" fill="rgba(0,0,0,.4)"/><circle cx="44" cy="166" r="18" fill="rgba(0,0,0,.4)"/><path d="M110 120C70 96 90 66 110 88C130 66 150 96 110 120Z" fill="rgba(255,190,200,.55)"/>'+CP,
+por:B+'<path d="M72 152Q70 110 100 108Q132 110 128 152L134 215Q118 200 120 172Q100 152 80 172Q82 200 66 215Z" fill="'+D+'"/><path d="M50 262Q55 205 100 200Q145 205 150 262Z" fill="'+D+'"/><ellipse cx="100" cy="152" rx="22" ry="27" fill="'+D+'"/>',
+bd:B+'<ellipse cx="62" cy="122" rx="17" ry="21" fill="rgba(255,255,255,.4)"/><ellipse cx="100" cy="96" rx="17" ry="21" fill="rgba(255,210,120,.55)"/><ellipse cx="138" cy="126" rx="17" ry="21" fill="rgba(255,150,180,.5)"/><path d="M62 143L100 228M100 117L100 228M138 147L100 228" stroke="rgba(255,255,255,.5)" fill="none"/><rect x="66" y="232" width="68" height="30" rx="4" fill="'+D+'"/><rect x="66" y="226" width="68" height="9" rx="4" fill="rgba(255,255,255,.55)"/><path d="M84 214h3v12h-3zM98 214h3v12h-3zM112 214h3v12h-3z" fill="rgba(255,255,255,.75)"/><circle cx="85.5" cy="210" r="3" fill="#f6e0a0"/><circle cx="99.5" cy="210" r="3" fill="#f6e0a0"/><circle cx="113.5" cy="210" r="3" fill="#f6e0a0"/>',
+cam:B+'<rect x="52" y="196" width="96" height="62" rx="10" fill="'+D+'"/><rect x="76" y="184" width="30" height="16" rx="4" fill="'+D+'"/><circle cx="100" cy="226" r="22" fill="rgba(0,0,0,.7)"/><circle cx="100" cy="226" r="13" fill="rgba(217,181,107,.7)"/><circle cx="100" cy="226" r="5" fill="rgba(0,0,0,.8)"/><circle cx="132" cy="208" r="4" fill="rgba(217,181,107,.8)"/>',
+vid:B+'<rect x="56" y="206" width="88" height="52" rx="4" fill="'+D+'"/><path d="M56 192L144 180L146 196L58 208Z" fill="rgba(0,0,0,.7)"/><path d="M70 190L80 189L72 205L62 206ZM92 188L102 187L94 203L84 204ZM114 185L124 184L116 200L106 201Z" fill="rgba(217,181,107,.7)"/><path d="M90 220L90 246L116 233Z" fill="rgba(217,181,107,.8)"/>',
+fam:B+'<circle cx="68" cy="158" r="10" fill="'+D+'"/><rect x="56" y="170" width="24" height="92" rx="9" fill="'+D+'"/><circle cx="132" cy="160" r="10" fill="'+D+'"/><rect x="120" y="172" width="24" height="90" rx="9" fill="'+D+'"/><circle cx="100" cy="200" r="8" fill="'+D+'"/><rect x="92" y="210" width="16" height="52" rx="6" fill="'+D+'"/>'};
+var SCN={"Wedding":"wed","Wedding Glow":"wed","Wedding Highlight":"wed","Photography":"cam","Videography":"vid","Pre-Shoot":"pre","Pre-Shoot Glow":"pre","Pre-Shoot Reel":"pre","Birthday Shoots":"bd","Birthday":"bd","Birthday Joy":"bd","Birthday Highlights":"bd","Golden Hour":"por","Portrait Moments":"por","Portrait Session":"por","Candid Frames":"fam","Family Moments":"fam","Cinematic Nights":"vid","Cinematic Reel":"vid","Behind the Lens":"cam"},TL=["wed","por","pre","bd","fam","cam","vid"];
+function K(n){return SCN[n]||"por"}
+function ph(k,f){return '<svg class="ph" viewBox="0 0 200 300" preserveAspectRatio="'+(f?"xMaxYMax meet":"xMidYMax slice")+'" aria-hidden="true">'+FG[k]+'</svg>'}
+document.querySelector(".bg").innerHTML=ph("wed").replace('class="ph"','class="ph hh"');
+
+var DT=[["Home","முகப்பு","මුල් පිටුව"],["Looks","தோற்றங்கள்","පෙනුම"],["Shoots","ஷூட்கள்","ෂූට්"],["Services","சேவைகள்","සේවා"],["Showreel","ஷோரீல்","ෂෝරීල්"],["Stories","கதைகள்","කතා"],["Contact","தொடர்பு","සම්බන්ධ වන්න"],
+["LENS AND LEGACY · PHOTOGRAPHY & VIDEOGRAPHY","LENS AND LEGACY · புகைப்படம் & வீடியோ","LENS AND LEGACY · ඡායාරූපකරණය සහ වීඩියෝකරණය"],
+["Capture Today…","இன்றைப் படம்பிடிக்கிறோம்…","අද ග්‍රහණය කරන්න…"],["Preserve Forever.","என்றும் பாதுகாக்கிறோம்.","සදහටම රැකගන්න."],["Capture Today.","இன்றைப் படம்பிடிக்கிறோம்.","අද ග්‍රහණය කරන්න."],
+["We capture every beautiful moment of your life in cinematic quality.","உங்கள் வாழ்வின் ஒவ்வொரு அழகான தருணத்தையும் சினிமாட்டிக் தரத்தில் படம்பிடிக்கிறோம்.","ඔබේ ජීවිතයේ සෑම අලංකාර මොහොතක්ම සිනමාත්මක තත්ත්වයෙන් ග්‍රහණය කරමු."],
+["Book a Shoot","ஷூட் முன்பதிவு","ෂූට් එකක් වෙන්කරන්න"],["Explore the Looks","தோற்றங்களைப் பாருங்கள்","පෙනුම බලන්න"],
+["Choose your","உங்கள் மூடை","ඔබේ මූඩ් එක"],["Mood.","தேர்ந்தெடுங்கள்.","තෝරන්න."],
+["Pick a mood and see the matching shoot.","ஒரு மூடைத் தேர்ந்தெடுங்கள் – அதற்கேற்ற ஷூட்டைப் பாருங்கள்.","මූඩ් එකක් තෝරා ගැළපෙන ෂූට් එක බලන්න."],
+["Pick a","ஒரு ஷூட்டை","ෂූට් එකක්"],["Shoot.","தேர்வு செய்யுங்கள்.","තෝරාගන්න."],
+["Swipe or scroll – the cards rotate in 3D.","Swipe / scroll செய்யுங்கள் – கார்டுகள் 3D-யில் சுழலும்.","ස්වයිප් / ස්ක්‍රෝල් කරන්න – කාඩ්පත් 3D වලින් කරකැවේ."],
+["Every service,","ஒவ்வொரு சேவையும்,","සෑම සේවාවක්ම,"],["on the rail.","ஒரே வரிசையில்.","එකම රේල් එකේ."],
+["Our","எங்கள்","අපගේ"],["Gallery.","கேலரி.","ගැලරිය."],
+["Stories,","கதைகள்,","කතා,"],["in motion.","இயக்கத்தில்.","චලනයෙන්."],["Tap a story.","ஒரு ஸ்டோரியைத் தொடுங்கள்.","කතාවක් ඔබන්න."],
+["Photo, film,","புகைப்படம், வீடியோ,","ඡායාරූප, චිත්‍රපට,"],["one story.","ஒரே கதை.","එකම කතාව."],
+["Feel the","அந்தத் தருணத்தை","ඒ මොහොත"],["moment.","உணருங்கள்.","විඳගන්න."],
+["Your video plays here ▶","உங்கள் வீடியோ இங்கே ஓடும் ▶","ඔබේ වීඩියෝව මෙතන ධාවනය වේ ▶"],["Your video here","உங்கள் வீடியோ இங்கே","ඔබේ වීඩියෝව මෙතන"],
+["Let's","நாம்","අපි"],["talk.","பேசலாம்.","කතා කරමු."],
+["Send your details and we'll call you soon.","விவரங்களை அனுப்புங்கள், விரைவில் அழைக்கிறோம்.","ඔබේ විස්තර එවන්න, අපි ඉක්මනින් අමතන්නෙමු."],
+["Name","பெயர்","නම"],["Phone","தொலைபேசி","දුරකථන"],["Email","மின்னஞ்சல்","ඊමේල්"],["Service","சேவை","සේවාව"],["Event date","நிகழ்வு தேதி","සිදුවීමේ දිනය"],["Message","செய்தி","පණිවිඩය"],
+["Send on WhatsApp","WhatsApp-ல் அனுப்பு","WhatsApp හරහා යවන්න"],["Thank you! If WhatsApp doesn't open,","நன்றி! WhatsApp திறக்கவில்லை என்றால்","ස්තූතියි! WhatsApp විවෘත නොවුනේ නම්,"],["click here","இங்கே கிளிக் செய்யுங்கள்","මෙතන ක්ලික් කරන්න"],["Hello!","வணக்கம்!","ආයුබෝවන්!"],
+["© Lens and Legacy · All rights reserved","© Lens and Legacy · அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை","© Lens and Legacy · සියලු හිමිකම් ඇවිරිණි"],
+["Wedding","திருமணம்","විවාහ"],["Photography","புகைப்படம்","ඡායාරූපකරණය"],["Videography","வீடியோகிராபி","වීඩියෝකරණය"],["Pre-Shoot","ப்ரீ-ஷூட்","පූර්ව ෂූට්"],["Birthday Shoots","பிறந்தநாள் ஷூட்","උපන්දින ෂූට්"],
+["Wedding memories full of tears and laughter.","கண்ணீரும் சிரிப்பும் கலந்த திருமண நினைவுகள்.","කඳුළු සහ සිනහවෙන් පිරුණු මංගල මතකයන්."],
+["Clear, beautiful photographs for every moment.","தெளிவான, அழகான புகைப்படங்கள் – ஒவ்வொரு தருணத்திற்கும்.","සෑම මොහොතකටම පැහැදිලි, අලංකාර ඡායාරූප."],
+["Cinematic-quality video and highlight films.","சினிமா தரத்தில் வீடியோ மற்றும் ஹைலைட் ஃபிலிம்.","සිනමාත්මක තත්ත්වයේ වීඩියෝ සහ හයිලයිට් චිත්‍රපට."],
+["Couple shoots at beautiful locations.","அழகான இடங்களில் ஜோடிகளுக்கான ஷூட்.","ලස්සන ස්ථානවල යුවළ සඳහා ෂූට්."],
+["Joyful birthday moments.","பிறந்தநாள் மகிழ்ச்சியான தருணங்கள்.","උපන්දින සතුටු මොහොත්."],
+["Book this look","இந்தத் தோற்றத்தை முன்பதிவு செய்ய","මෙම පෙනුම වෙන්කරන්න"],
+["Birthday","பிறந்தநாள்","උපන්දිනය"],["Full-day coverage","முழு நாள் கவரேஜ்","සම්පූර්ණ දින ආවරණය"],["Every moment, framed","ஒவ்வொரு தருணமும் சட்டத்தில்","සෑම මොහොතක්ම රාමුවක"],["Cinematic films","சினிமாட்டிக் ஃபிலிம்கள்","සිනමාත්මක චිත්‍රපට"],["Couple shoots","ஜோடி ஷூட்கள்","යුවළ ෂූට්"],["Joyful celebrations","மகிழ்ச்சியான கொண்டாட்டங்கள்","සතුටුදායක සැමරුම්"],
+["Wedding Shoots","திருமண ஷூட்கள்","විවාහ ෂූට්"],["Photo & film coverage","புகைப்படம் & வீடியோ கவரேஜ்","ඡායාරූප සහ වීඩියෝ ආවරණය"],["Stills for every moment","ஒவ்வொரு தருணத்திற்கும் புகைப்படங்கள்","සෑම මොහොතකටම ඡායාරූප"],["Cinematic films & edits","சினிமாட்டிக் ஃபிலிம்கள் & எடிட்டிங்","සිනමාත්මක චිත්‍රපට සහ සංස්කරණ"],["Pre-Shoots","ப்ரீ-ஷூட்கள்","පූර්ව ෂූට්ස්"],["Kids & family","குழந்தைகள் & குடும்பம்","ළමයි සහ පවුල"],
+["All","அனைத்தும்","සියල්ල"],["Video","வீடியோ","වීඩියෝ"],
+["Wedding Glow","திருமண ஒளி","මංගල දීප්තිය"],["Golden Hour","தங்க நேரம்","රන්වන් වේලාව"],["Pre-Shoot Glow","ப்ரீ-ஷூட் பிரகாசம்","පූර්ව ෂූට් දීප්තිය"],["Portrait Moments","போர்ட்ரெய்ட் தருணங்கள்","පෝට්‍රේට් මොහොත්"],["Birthday Joy","பிறந்தநாள் மகிழ்ச்சி","උපන්දින සතුට"],["Candid Frames","இயல்பான காட்சிகள்","ස්වාභාවික රාමු"],["Cinematic Nights","சினிமா இரவுகள்","සිනමා රාත්‍රි"],["Enquire","விசாரிக்க","විමසන්න"],
+["Wedding Highlight","திருமண ஹைலைட்","මංගල හයිලයිට්"],["Pre-Shoot Reel","ப்ரீ-ஷூட் ரீல்","පූර්ව ෂූට් රීල්"],["Birthday Highlights","பிறந்தநாள் ஹைலைட்","උපන්දින හයිලයිට්"],["Cinematic Reel","சினிமா ரீல்","සිනමා රීල්"],["Portrait Session","போர்ட்ரெய்ட் செஷன்","පෝට්‍රේට් සැසිය"],["Family Moments","குடும்பத் தருணங்கள்","පවුල් මොහොත්"],["Behind the Lens","லென்ஸ் பின்னணி","ලෙන්ස් පිටුපස"],
+["Wedding film","திருமண ஃபிலிம்","විවාහ චිත්‍රපටය"],["Couple film","ஜோடி ஃபிலிம்","යුවළ චිත්‍රපටය"],["Birthday shoot","பிறந்தநாள் ஷூட்டிங்","උපන්දින ෂූට් එක"],["Studio","ஸ்டுடியோ","ස්ටූඩියෝ"],
+["Cinematic Film","சினிமாட்டிக் ஃபிலிம்","සිනමාත්මක ෆිල්ම්"],["Photo + Film","புகைப்படம் + ஃபிலிம்","ඡායාරූප + ෆිල්ම්"],
+["Sharp images – albums and prints.","தெளிவான படங்கள் – ஆல்பம் மற்றும் பிரிண்ட்.","පැහැදිලි ඡායාරූප – ඇල්බම් සහ මුද්‍රණ."],
+["Cinematic highlights and full-length films.","சினிமா தரத்தில் ஹைலைட் மற்றும் முழு ஃபிலிம்.","සිනමාත්මක හයිලයිට් සහ සම්පූර්ණ චිත්‍රපට."],
+["The complete memory – photos and film together.","இரண்டும் சேர்ந்த முழுமையான நினைவு.","ඡායාරූප සහ චිත්‍රපට දෙකම එක්ව සම්පූර්ණ මතකය."]];
+var LI={en:0,ta:1,si:2},LN="en",REV={};
+DT.forEach(function(e){e.forEach(function(v){REV[v]=e})});
+function T(s){var e=REV[s];return e?e[LI[LN]]:s}
+function ap(l){LN=l;document.documentElement.lang=l;try{localStorage.setItem("lang",l)}catch(x){}
+var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n,a=[];while(n=w.nextNode())a.push(n);
+a.forEach(function(n){var p=n.parentNode.nodeName;if(p=="SCRIPT"||p=="STYLE")return;var t=n.nodeValue,k=t.trim(),e=REV[k];if(e)n.nodeValue=t.replace(k,function(){return e[LI[l]]})});
+[].forEach.call(document.querySelectorAll("#lg button"),function(b){b.classList.toggle("on",b.dataset.l==l)});
+arf();if($("ov").classList.contains("on"))show()}
+function ctr(t,fn){function f(){var c=t.scrollLeft+t.clientWidth/2,k=[].slice.call(t.children).filter(function(e){return e.offsetParent}),b=0,bd=1e9;k.forEach(function(e,i){var d=Math.abs(e.offsetLeft+e.offsetWidth/2-c);if(d<bd){bd=d;b=i}});k.forEach(function(e,i){fn(e,e.offsetLeft+e.offsetWidth/2-c,i,b)});return b}t.addEventListener("scroll",f,{passive:true});window.addEventListener("resize",f);f();return f}
+/* moods */
+var M=[["💍","Wedding","கண்ணீரும் சிரிப்பும் கலந்த திருமண நினைவுகள்.","#d9b56b,#3a2a0c"],["📸","Photography","தெளிவான, அழகான புகைப்படங்கள் – ஒவ்வொரு தருணத்திற்கும்.","#d9b56b,#4a3510"],["🎬","Videography","சினிமா தரத்தில் வீடியோ மற்றும் ஹைலைட் ஃபிலிம்.","#4a2a6e,#150a22"],["💕","Pre-Shoot","அழகான இடங்களில் ஜோடிகளுக்கான ஷூட்.","#7a1f3d,#2a0a18"],["🎂","Birthday Shoots","பிறந்தநாள் மகிழ்ச்சியான தருணங்கள்.","#a85a2a,#3a1a08"]];
+M.forEach(function(m,i){var a=document.createElement("button");a.className="am";a.style.cssText="--i:"+i+";background:"+G(m[3]);a.innerHTML=ph(K(m[1]))+"<b>"+m[0]+"</b>"+m[1];a.onclick=function(){mood(i)};$("arches").appendChild(a);var l=document.createElement("button");l.innerHTML=m[0]+"&nbsp; <span>"+m[1]+"</span>";l.onclick=function(){mood(i)};$("ml").appendChild(l)});
+function mood(i){var m=M[i],b=$("big");[].forEach.call($("arches").children,function(e,j){e.classList.toggle("on",i==j)});[].forEach.call($("ml").children,function(e,j){e.classList.toggle("on",i==j)});b.style.background=G(m[3]);b.innerHTML=ph(K(m[1]),1)+"<div class='em'>"+m[0]+"</div><h3 class='serif'>"+T(m[1])+"</h3><p>"+T(m[2])+"</p><div><a class='btn' href='#contact'>"+T("Book this look")+"</a></div>";b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop")}
+mood(0);
+/* packs */
+var P=[["Wedding","Full-day coverage","#b08d4a,#2a1e0a"],["Photography","Every moment, framed","#d9b56b,#7a5a1a"],["Videography","Cinematic films","#8a1c3a,#2e0814"],["Pre-Shoot","Couple shoots","#4a2a6e,#1a0c30"],["Birthday","Joyful celebrations","#1c4a6e,#0a2238"]];
+P.forEach(function(p){var d=document.createElement("div");d.className="pk";d.style.background=G(p[2]);d.innerHTML=ph(K(p[0]))+"<b class='serif'>"+p[0]+"</b><span>"+p[1]+"</span>";$("cyl").appendChild(d)});
+ctr($("cyl"),function(e,d){var a=Math.abs(d)/240;e.style.transform="perspective(900px) rotateY("+(-d/240*36)+"deg) translateZ("+(-a*80)+"px) scale("+Math.max(.8,1-a*.07)+")";e.style.opacity=Math.max(.5,1-a*.22)});
+/* rail */
+var S=[["💍","Wedding Shoots","Photo &amp; film coverage","p"],["📸","Photography","Stills for every moment","p"],["🎬","Videography","Cinematic films &amp; edits","v"],["💕","Pre-Shoots","Couple shoots","p"],["🎂","Birthday Shoots","Kids &amp; family","p"]];
+S.forEach(function(s,i){var d=document.createElement("div");d.className="it";d.dataset.t=s[3];d.innerHTML="<div class='sw' style='--d:-"+(i*.7)+"s'><div><div class='e'>"+s[0]+"</div><h4>"+s[1]+"</h4><p>"+s[2]+"</p></div></div>";$("rail").appendChild(d);var o=document.createElement("option");o.innerHTML=s[1];$("sv").appendChild(o)});
+var rf=ctr($("rail"),function(e,d,i,b){e.classList.toggle("fx",i==b)});
+[["all","All"],["p","Photography"],["v","Video"]].forEach(function(f,i){var b=document.createElement("button");b.className="pl"+(i?"":" on");b.textContent=f[1];b.onclick=function(){[].forEach.call($("pills").children,function(x){x.classList.toggle("on",x==b)});[].forEach.call($("rail").children,function(e){e.style.display=(f[0]=="all"||e.dataset.t==f[0])?"":"none"});$("rail").scrollLeft=0;rf()};$("pills").appendChild(b)});
+/* feel */
+var tc=["#d9b56b,#4a3510","#7a1f3d,#2a0a18","#1c4a6e,#08182a","#1f6b55,#06231b","#9a6a3a,#2a1a0a"];
+["cl","cr"].forEach(function(id,k){for(var i=0;i<5;i++){var d=document.createElement("div");d.style.background=G(tc[(i+k*2)%5]);d.innerHTML=ph(TL[(i+k*2)%7]);$(id).appendChild(d)}});
+var pl=false;$("cv").onclick=function(){pl=!pl;$("rc").textContent=pl?T("Your video plays here ▶"):T("Showreel")};
+function feel(){var f=$("feel"),r=f.getBoundingClientRect(),p=cl(-r.top/(r.height-innerHeight),0,1);$("cv").style.transform="scale("+(.5+p*.6)+")";$("cl").style.transform="translateY("+(80-p*260)+"px)";$("cr").style.transform="translateY("+(-160+p*260)+"px)";$("ft").style.opacity=1-p*.7}
+/* arch */
+var A=[["#d9b56b,#3a2a0c","Wedding Glow"],["#d9b56b,#4a3510","Golden Hour"],["#7a1f3d,#2a0a18","Pre-Shoot Glow"],["#1c4a6e,#08182a","Portrait Moments"],["#a85a2a,#3a1a08","Birthday Joy"],["#1f6b55,#06231b","Candid Frames"],["#4a2a6e,#150a22","Cinematic Nights"]];
+A.forEach(function(a){var d=document.createElement("div");d.className="ar";d.style.background=G(a[0]);d.innerHTML=ph(K(a[1]));$("arch").appendChild(d)});
+var arf=ctr($("arch"),function(e,d,i,b){var a=Math.abs(d)/170,s=d<0?-1:1;e.style.transform="translateY("+Math.min(a,2)*26+"px) rotate("+s*Math.min(a,2.5)*6+"deg) scale("+Math.max(.7,1.18-a*.2)+")";e.style.opacity=Math.max(.4,1-a*.25);if(i==b)$("ac").textContent=T(A[i][1])});
+/* stories */
+var R=[["Wedding Highlight","Wedding film","#d9b56b,#3a2a0c"],["Pre-Shoot Reel","Couple film","#7a1f3d,#220814"],["Birthday Highlights","Birthday shoot","#a85a2a,#2e1405"],["Cinematic Reel","Videography","#4a2a6e,#120a28"],["Portrait Session","Photography","#d9b56b,#2e2008"],["Family Moments","Photography","#1f6b55,#06231b"],["Behind the Lens","Studio","#1c4a6e,#08182a"]],ci=0;
+R.forEach(function(r,i){var b=document.createElement("button");b.className="rc";b.style.background=G(r[2]);b.innerHTML=ph(K(r[0]))+"<b>"+r[0]+"</b><span>"+r[1]+"</span>";b.onclick=function(){ci=i;$("ov").classList.add("on");document.body.style.overflow="hidden";show()};$("rt").appendChild(b)});
+function sd(j){var n=R.length;j=(j+n)%n;return "<button class='sd' data-j='"+j+"' style='background:"+G(R[j][2])+"' aria-label='Story'>"+ph(K(R[j][0]))+"</button>"}
+function show(){var r=R[ci];$("ovm").innerHTML=sd(ci-1)+"<div class='mn' style='background:"+G(r[2])+"'>"+ph(K(r[0]))+"<div class='pg'><i></i></div><b class='serif'>"+T(r[0])+"</b><span>"+T(r[1])+" — "+T("Your video here")+"</span></div>"+sd(ci+1)}
+function go(j){ci=(j+R.length)%R.length;show()}
+$("ovm").addEventListener("click",function(e){var b=e.target.closest(".sd");if(b)go(+b.dataset.j)});
+$("ovm").addEventListener("animationend",function(e){if(e.animationName=="pg")go(ci+1)});
+function cls(){$("ov").classList.remove("on");document.body.style.overflow="";$("ovm").innerHTML=""}
+$("x").onclick=cls;document.addEventListener("keydown",function(e){if(!$("ov").classList.contains("on"))return;if(e.key=="Escape")cls();if(e.key=="ArrowRight")go(ci+1);if(e.key=="ArrowLeft")go(ci-1)});
+/* weave */
+var W,H,cv=$("wv"),x=cv.getContext("2d"),vis=false,sw=2;
+var SW=[["Photography","#d9b56b","#f6e0a0","#8a6a22","தெளிவான படங்கள் – ஆல்பம் மற்றும் பிரிண்ட்."],["Cinematic Film","#c0396b","#e58aa8","#7a1f3d","சினிமா தரத்தில் ஹைலைட் மற்றும் முழு ஃபிலிம்."],["Photo + Film","#1f6b55","#d9b56b","#7a1f3d","இரண்டும் சேர்ந்த முழுமையான நினைவு."]];
+SW.forEach(function(s,i){var b=document.createElement("button");b.className="sb"+(i==sw?" on":"");b.innerHTML="<i style='background:"+s[1]+"'></i>"+s[0];b.onclick=function(){sw=i;[].forEach.call($("sws").children,function(e,j){e.classList.toggle("on",i==j)});$("wd").textContent=T(s[4])};$("sws").appendChild(b)});
+$("wd").textContent=SW[sw][4];
+function rs(){var d=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0)}
+rs();window.addEventListener("resize",rs);
+new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+function dr(t){requestAnimationFrame(dr);if(!vis)return;x.clearRect(0,0,W,H);var c=SW[sw];for(var k=0;k<3;k++){x.beginPath();for(var i=0;i<=W;i+=6){var y=H/2+Math.sin(i*.008+t*.0012+k*2.1)*(60+k*12)*Math.sin(i*.003+t*.0004)+Math.cos(i*.012-t*.0009+k)*18;i?x.lineTo(i,y):x.moveTo(i,y)}x.strokeStyle=c[k+1];x.lineWidth=16-k*3;x.lineCap="round";x.stroke()}}
+requestAnimationFrame(dr);
+/* scroll: progress bar, nav, feel */
+var ids=["home","moods","packs","services","feel","stories","contact"],links=[].slice.call($("nav").children),tk=false;
+function sc(){tk=false;var h=document.documentElement;$("bar").style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+"%";var a=0;ids.forEach(function(id,i){if($(id).getBoundingClientRect().top<innerHeight*.4)a=i});links.forEach(function(l,i){l.classList.toggle("on",i==a)});feel()}
+addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(sc)}},{passive:true});addEventListener("resize",sc);sc();
+/* reveal + form */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.15});
+[].forEach.call(document.querySelectorAll(".rv"),function(e){io.observe(e)});
+$("f").addEventListener("submit",function(e){e.preventDefault();var v=[].map.call(this.querySelectorAll("input,select,textarea"),function(i){return i.value}),m=T("Hello!")+" "+T("Name")+": "+v[0]+", "+T("Phone")+": "+v[1]+", "+T("Email")+": "+v[2]+", "+T("Service")+": "+v[3]+", "+T("Event date")+": "+v[4]+", "+T("Message")+": "+v[5],u="https://wa.me/94758802042?text="+encodeURIComponent(m);$("wa").href=u;$("ok").style.display="block";window.open(u,"_blank");this.reset()});
+
+[].forEach.call(document.querySelectorAll("#lg button"),function(b){b.onclick=function(){ap(b.dataset.l)}});
+var l0="";try{l0=localStorage.getItem("lang")||""}catch(x){}
+if(!LI.hasOwnProperty(l0)){var nl=(navigator.language||"").slice(0,2);l0=(nl=="si"||nl=="ta")?nl:"en"}
+window.__ok=1;
+ap(l0);
+var tc0=Date.now();setInterval(function(){var t=Math.floor((Date.now()-tc0)/1000);$("tcd").textContent="00:"+("0"+Math.floor(t/60)%100).slice(-2)+":"+("0"+t%60).slice(-2)},1000);
+</script>
+<script>setTimeout(function(){if(!window.__ok)document.documentElement.className=""},2500)</script>
+</body>
+</html>
